@@ -34,6 +34,8 @@ for (size_t i = 0 ; i < table->size ; i++) {
 /* -----== OR ==----- */
 
 fta_iter(table, &do_something);
+```
 
-fta_release(table);                           // free the array at the ends to prevent leaks
+```C
+fta_release(table);                           // free the array at the end to prevent leaks
 ```
