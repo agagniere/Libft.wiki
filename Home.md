@@ -1,1 +1,4 @@
-Welcome to the Libft wiki!
+# Libft manual
+
+This library provides several types :
+ - [Arrays](https://github.com/Xxdzs/Libft/wiki/Arrays)
