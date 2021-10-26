@@ -37,5 +37,5 @@ fta_iter(table, &do_something);
 ```
 
 ```C
-fta_release(table);                           // free the array at the end to prevent leaks
+fta_clear(table);                           // free the array at the end to prevent leaks
 ```
